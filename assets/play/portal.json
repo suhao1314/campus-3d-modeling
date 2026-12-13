@@ -1,0 +1,3 @@
+{"sites":[{"id":"portal","source":"Original metric test fixture","status":"estimated","xy":[0,0],"rotation":0,
+"parts":[["left",-1.25,0,0,1,1,3],["right",1.25,0,0,1,1,3],["lintel",0,0,2.4,1.5,1,0.6]],
+"colors":{"lintel":[0.56,0.31,0.21]}}]}

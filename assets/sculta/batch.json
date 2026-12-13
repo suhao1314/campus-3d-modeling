@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "limits": {
+    "triangles": 2500,
+    "bytes": 1000000,
+    "materials": 128
+  },
+  "assets": [
+    {
+      "id": "gate",
+      "source": "gate.json"
+    },
+    {
+      "id": "library",
+      "source": "library.json"
+    },
+    {
+      "id": "schools",
+      "source": "schools.json"
+    }
+  ]
+}

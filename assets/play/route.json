@@ -1,0 +1,20 @@
+{
+  "radius":0.35, "height":1.8,
+  "solids":["portal_left","portal_right","portal_lintel"],
+  "zones":{
+    "library":{"center":[0,2,1],"radius":0.65},
+    "canteen":{"center":[0,2,1],"radius":0.65},
+    "classroom":{"center":[0,-2,1],"radius":0.65}
+  },
+  "start":[0,-3,0],
+  "stops":[
+    {"id":"library","point":[0,2,0]},
+    {"id":"canteen","point":[0,12,0]},
+    {"id":"classroom","point":[0,22,0]}
+  ],
+  "blocked":[
+    {"from":[1.25,-3,0],"to":[1.25,2,0],"hit":"library/portal_right"},
+    {"from":[-1.25,7,0],"to":[-1.25,12,0],"hit":"canteen/portal_left"},
+    {"from":[0,17,0],"to":[0,22,0],"height":2.65,"hit":"classroom/portal_lintel"}
+  ]
+}

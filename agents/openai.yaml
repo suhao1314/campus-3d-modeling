@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D 建模与游戏资产"
+  short_description: "从 Sculta 白模、Blender 美术到批量构建、引擎碰撞和可玩路线验收"
+  default_prompt: "用 $campus-3d-modeling 先核对项目和交付目标，选成本合适的样件验证，再按需批量构建、检查并交接。"

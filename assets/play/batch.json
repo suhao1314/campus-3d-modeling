@@ -1,0 +1,10 @@
+{
+  "version":1,
+  "limits":{"triangles":200,"materials":4,"bytes":50000},
+  "scene_limits":{"triangles":400,"primitives":16},
+  "assets":[
+    {"id":"library","source":"portal.json","at":[0,0,0]},
+    {"id":"canteen","source":"portal.json","at":[0,10,0]},
+    {"id":"classroom","source":"portal.json","at":[0,20,0],"yaw":180}
+  ]
+}
